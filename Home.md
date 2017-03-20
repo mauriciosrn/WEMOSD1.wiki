@@ -1,3 +1,4 @@
+```
  #include <ESP8266WiFi.h>
 const char* ssid = "DIR610";
 const char* password = "porracaralho";
@@ -98,3 +99,4 @@ delay(1);
 Serial.println("Client disonnected");
 Serial.println("");
 }
+```
